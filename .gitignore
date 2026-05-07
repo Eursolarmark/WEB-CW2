@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+.venv/
+venv/
+*.pyc
+data/index.json
+data/test_*.json
